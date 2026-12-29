@@ -4,6 +4,9 @@ Vernieuwde, statische en redactionele uitvoering van [christeneninnederland.nl](
 
 ## Kenmerken
 
+![Preview](preview.png)
+
+
 - **1-op-1 behoud van inhoud:** Alle bestaande koppen, teksten, citaten, tijdlijnen, berichten en interne/externe verwijzingen zijn ongewijzigd overgenomen.
 - **Tijdloos redactioneel ontwerp:** Gezet in *Newsreader* (koppen en citaten) en *Inter* (broodtekst en navigatie) op een warm papieren kleurenpalet met subtiele haarlijnen en rustige leesbreedtes.
 - **Direct geschikt voor GitHub Pages:** Alle HTML-pagina's staan in de hoofdmap en gebruiken uitsluitend relatieve paden zonder leidende slashes.
